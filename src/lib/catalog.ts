@@ -646,4 +646,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "rig-09",
     shorthand: "HOIST.CBL LOCK // load-ok",
   },
+  {
+    id: "pulse-rudder-servo",
+    title: "Rudder servo lock",
+    vertical: "maritime",
+    agentId: "rig-09",
+    shorthand: "RUD.SRV LOCK // angle-ok",
+  },
 ];

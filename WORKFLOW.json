@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-hoist-lock",
-    "title": "Hoist cable lock",
-    "shorthand": "HOIST.CBL LOCK // load-ok",
-    "at": "2026-11-28T08:20:00Z"
+    "id": "pulse-rudder-servo",
+    "title": "Rudder servo lock",
+    "shorthand": "RUD.SRV LOCK // angle-ok",
+    "at": "2026-11-29T08:20:00Z"
   }
 }
