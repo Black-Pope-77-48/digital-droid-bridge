@@ -653,4 +653,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "rig-09",
     shorthand: "RUD.SRV LOCK // angle-ok",
   },
+  {
+    id: "pulse-rw-lock",
+    title: "Reaction wheel lock",
+    vertical: "orbital",
+    agentId: "spar-12",
+    shorthand: "REAC.WHL LOCK // spin-ok",
+  },
 ];
