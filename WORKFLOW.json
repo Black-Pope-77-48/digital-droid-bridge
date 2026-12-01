@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-rw-lock",
-    "title": "Reaction wheel lock",
-    "shorthand": "REAC.WHL LOCK // spin-ok",
-    "at": "2026-11-30T08:20:00Z"
+    "id": "pulse-fuel-cell",
+    "title": "Fuel cell stack lock",
+    "shorthand": "FUEL.CELL LOCK // volt-ok",
+    "at": "2026-12-01T08:21:30Z"
   }
 }
