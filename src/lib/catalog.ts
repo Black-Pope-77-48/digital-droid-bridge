@@ -660,4 +660,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "spar-12",
     shorthand: "REAC.WHL LOCK // spin-ok",
   },
+  {
+    id: "pulse-fuel-cell",
+    title: "Fuel cell stack lock",
+    vertical: "energy",
+    agentId: "arc-02",
+    shorthand: "FUEL.CELL LOCK // volt-ok",
+  },
 ];
