@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-fuel-cell",
-    "title": "Fuel cell stack lock",
-    "shorthand": "FUEL.CELL LOCK // volt-ok",
-    "at": "2026-12-01T08:21:30Z"
+    "id": "pulse-fiber-splice",
+    "title": "Fiber splice lock",
+    "shorthand": "FIB.SPL LOCK // loss-ok",
+    "at": "2026-12-02T08:22:00Z"
   }
 }
