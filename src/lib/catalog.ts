@@ -667,4 +667,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "arc-02",
     shorthand: "FUEL.CELL LOCK // volt-ok",
   },
+  {
+    id: "pulse-fiber-splice",
+    title: "Fiber splice lock",
+    vertical: "compute",
+    agentId: "iris-21",
+    shorthand: "FIB.SPL LOCK // loss-ok",
+  },
 ];
