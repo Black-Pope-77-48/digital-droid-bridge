@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-fiber-splice",
-    "title": "Fiber splice lock",
-    "shorthand": "FIB.SPL LOCK // loss-ok",
-    "at": "2026-12-02T08:22:00Z"
+    "id": "pulse-pivot-arm",
+    "title": "Pivot arm lock",
+    "shorthand": "PIVOT.ARM LOCK // span-ok",
+    "at": "2026-12-03T08:22:00Z"
   }
 }
