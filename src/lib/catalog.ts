@@ -674,4 +674,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "iris-21",
     shorthand: "FIB.SPL LOCK // loss-ok",
   },
+  {
+    id: "pulse-pivot-arm",
+    title: "Pivot arm lock",
+    vertical: "agrifood",
+    agentId: "nest-18",
+    shorthand: "PIVOT.ARM LOCK // span-ok",
+  },
 ];
