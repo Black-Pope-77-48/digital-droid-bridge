@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-pivot-arm",
-    "title": "Pivot arm lock",
-    "shorthand": "PIVOT.ARM LOCK // span-ok",
-    "at": "2026-12-03T08:22:00Z"
+    "id": "pulse-audit-trail",
+    "title": "Audit trail lock",
+    "shorthand": "AUD.TRAIL LOCK // hash-ok",
+    "at": "2026-12-04T08:18:00Z"
   }
 }

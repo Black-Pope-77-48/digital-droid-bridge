@@ -5,7 +5,7 @@ export const VERTICAL_HINTS: Record<Vertical, string[]> = {
   energy: ["solar", "grid", "bus", "hinge", "batt", "pack", "turb", "pitch", "switchgear", "transformer", "tap", "valve", "act", "inverter", "sync", "breaker", "trip", "relay", "cap", "bank", "furnace", "scada", "tag", "fuel", "cell"],
   health: ["vitals", "med", "triage", "infusion", "pump", "sterile", "radio", "dose", "dial", "filt", "vent", "tidal", "ecg", "lead", "mri", "magnet", "pharm", "vial", "autoclave", "steam"],
   logistics: ["haul", "dock", "vector", "beam", "belt", "crane", "boom", "pallet", "wrap", "fork", "mast", "pipe", "clamp", "sort", "gate", "press", "brake", "roller", "conveyor", "stack", "agv", "path", "cnc", "hoist", "cable"],
-  finance: ["clear", "settle", "ledger", "recon", "nostro", "balance", "batch", "wire", "confirm"],
+  finance: ["clear", "settle", "ledger", "recon", "nostro", "balance", "batch", "wire", "confirm", "audit", "trail"],
   civic: ["yard", "permit", "control", "queue", "stamp", "zone", "water"],
   media: ["feed", "cast", "cut", "studio", "air", "cue", "slate", "boom", "mic"],
   legal: ["clause", "file", "hold", "claim", "docket"],

@@ -681,4 +681,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "nest-18",
     shorthand: "PIVOT.ARM LOCK // span-ok",
   },
+  {
+    id: "pulse-audit-trail",
+    title: "Audit trail lock",
+    vertical: "finance",
+    agentId: "iris-21",
+    shorthand: "AUD.TRAIL LOCK // hash-ok",
+  },
 ];
