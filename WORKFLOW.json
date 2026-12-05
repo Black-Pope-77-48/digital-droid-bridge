@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-audit-trail",
-    "title": "Audit trail lock",
-    "shorthand": "AUD.TRAIL LOCK // hash-ok",
-    "at": "2026-12-04T08:18:00Z"
+    "id": "pulse-boiler-feed",
+    "title": "Boiler feed lock",
+    "shorthand": "BOIL.FEED LOCK // level-ok",
+    "at": "2026-12-05T08:17:00Z"
   }
 }

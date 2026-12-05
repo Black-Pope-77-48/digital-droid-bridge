@@ -688,4 +688,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "iris-21",
     shorthand: "AUD.TRAIL LOCK // hash-ok",
   },
+  {
+    id: "pulse-boiler-feed",
+    title: "Boiler feed lock",
+    vertical: "energy",
+    agentId: "arc-02",
+    shorthand: "BOIL.FEED LOCK // level-ok",
+  },
 ];
