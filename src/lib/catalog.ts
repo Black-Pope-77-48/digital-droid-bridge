@@ -695,4 +695,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "arc-02",
     shorthand: "BOIL.FEED LOCK // level-ok",
   },
+  {
+    id: "pulse-traf-sig",
+    title: "Traffic signal lock",
+    vertical: "civic",
+    agentId: "kite-07",
+    shorthand: "TRAF.SIG LOCK // phase-ok",
+  },
 ];

@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-boiler-feed",
-    "title": "Boiler feed lock",
-    "shorthand": "BOIL.FEED LOCK // level-ok",
-    "at": "2026-12-05T08:17:00Z"
+    "id": "pulse-traf-sig",
+    "title": "Traffic signal lock",
+    "shorthand": "TRAF.SIG LOCK // phase-ok",
+    "at": "2026-12-06T08:17:00Z"
   }
 }
