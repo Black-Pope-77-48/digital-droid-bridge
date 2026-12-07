@@ -702,4 +702,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "kite-07",
     shorthand: "TRAF.SIG LOCK // phase-ok",
   },
+  {
+    id: "pulse-dock-lev",
+    title: "Dock leveler lock",
+    vertical: "logistics",
+    agentId: "haul-03",
+    shorthand: "DOCK.LEV LOCK // lip-ok",
+  },
 ];
