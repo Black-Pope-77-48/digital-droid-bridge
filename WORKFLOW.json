@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-traf-sig",
-    "title": "Traffic signal lock",
-    "shorthand": "TRAF.SIG LOCK // phase-ok",
-    "at": "2026-12-06T08:17:00Z"
+    "id": "pulse-dock-lev",
+    "title": "Dock leveler lock",
+    "shorthand": "DOCK.LEV LOCK // lip-ok",
+    "at": "2026-12-07T08:30:00Z"
   }
 }
