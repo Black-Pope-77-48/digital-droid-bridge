@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-dock-lev",
-    "title": "Dock leveler lock",
-    "shorthand": "DOCK.LEV LOCK // lip-ok",
-    "at": "2026-12-07T08:30:00Z"
+    "id": "pulse-ssd-raid",
+    "title": "SSD RAID parity lock",
+    "shorthand": "SSD.RAID LOCK // parity-ok",
+    "at": "2026-12-08T08:18:14Z"
   }
 }
