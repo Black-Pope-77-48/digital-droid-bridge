@@ -709,4 +709,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "haul-03",
     shorthand: "DOCK.LEV LOCK // lip-ok",
   },
+  {
+    id: "pulse-ssd-raid",
+    title: "SSD RAID parity lock",
+    vertical: "compute",
+    agentId: "iris-21",
+    shorthand: "SSD.RAID LOCK // parity-ok",
+  },
 ];
