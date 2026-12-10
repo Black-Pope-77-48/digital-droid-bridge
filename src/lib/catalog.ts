@@ -723,4 +723,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "haul-03",
     shorthand: "RFID.GATE LOCK // tag-ok",
   },
+  {
+    id: "pulse-notary-seal",
+    title: "Notary seal hold",
+    vertical: "legal",
+    agentId: "iris-21",
+    shorthand: "NOT.SEAL HOLD // stamp-ok",
+  },
 ];
