@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-rfid-gate",
-    "title": "RFID gate lock",
-    "shorthand": "RFID.GATE LOCK // tag-ok",
-    "at": "2026-12-09T08:22:00Z"
+    "id": "pulse-notary-seal",
+    "title": "Notary seal hold",
+    "shorthand": "NOT.SEAL HOLD // stamp-ok",
+    "at": "2026-12-10T08:18:00Z"
   }
 }
