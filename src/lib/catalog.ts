@@ -730,4 +730,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "iris-21",
     shorthand: "NOT.SEAL HOLD // stamp-ok",
   },
+  {
+    id: "pulse-desal-mem",
+    title: "Desal membrane hold",
+    vertical: "climate",
+    agentId: "kite-07",
+    shorthand: "DESAL.MEM HOLD // flux-ok",
+  },
 ];
