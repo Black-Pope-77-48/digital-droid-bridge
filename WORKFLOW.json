@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-desal-mem",
-    "title": "Desal membrane hold",
-    "shorthand": "DESAL.MEM HOLD // flux-ok",
-    "at": "2026-12-11T08:18:00Z"
+    "id": "pulse-rotor-bal",
+    "title": "Rotor balance hold",
+    "shorthand": "ROTOR.BAL HOLD // vib-ok",
+    "at": "2026-12-12T08:18:00Z"
   }
 }

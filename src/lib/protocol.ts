@@ -2,7 +2,7 @@ import { PULSE_TEMPLATES, type JobTemplate, type Vertical } from "./catalog";
 
 export const VERTICAL_HINTS: Record<Vertical, string[]> = {
   orbital: ["keel", "ring", "lattice", "spine", "seal", "weld", "bead", "gimbal", "thruster", "radar", "alt", "wheel"],
-  energy: ["solar", "grid", "bus", "hinge", "batt", "pack", "turb", "pitch", "switchgear", "transformer", "tap", "valve", "act", "inverter", "sync", "breaker", "trip", "relay", "cap", "bank", "furnace", "scada", "tag", "fuel", "cell", "boiler", "feed"],
+  energy: ["solar", "grid", "bus", "hinge", "batt", "pack", "turb", "pitch", "switchgear", "transformer", "tap", "valve", "act", "inverter", "sync", "breaker", "trip", "relay", "cap", "bank", "furnace", "scada", "tag", "fuel", "cell", "boiler", "feed", "rotor", "balance"],
   health: ["vitals", "med", "triage", "infusion", "pump", "sterile", "radio", "dose", "dial", "filt", "vent", "tidal", "ecg", "lead", "mri", "magnet", "pharm", "vial", "autoclave", "steam"],
   logistics: ["haul", "dock", "vector", "beam", "belt", "crane", "boom", "pallet", "wrap", "fork", "mast", "pipe", "clamp", "sort", "gate", "press", "brake", "roller", "conveyor", "stack", "agv", "path", "cnc", "hoist", "cable", "leveler", "rfid"],
   finance: ["clear", "settle", "ledger", "recon", "nostro", "balance", "batch", "wire", "confirm", "audit", "trail"],

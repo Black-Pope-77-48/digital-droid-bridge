@@ -737,4 +737,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "kite-07",
     shorthand: "DESAL.MEM HOLD // flux-ok",
   },
+  {
+    id: "pulse-rotor-bal",
+    title: "Rotor balance hold",
+    vertical: "energy",
+    agentId: "arc-02",
+    shorthand: "ROTOR.BAL HOLD // vib-ok",
+  },
 ];
