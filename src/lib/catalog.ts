@@ -744,4 +744,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "arc-02",
     shorthand: "ROTOR.BAL HOLD // vib-ok",
   },
+  {
+    id: "pulse-cool-loop",
+    title: "Coolant loop lock",
+    vertical: "compute",
+    agentId: "iris-21",
+    shorthand: "COOL.LOOP LOCK // flow-ok",
+  },
 ];

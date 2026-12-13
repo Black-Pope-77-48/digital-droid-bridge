@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-rotor-bal",
-    "title": "Rotor balance hold",
-    "shorthand": "ROTOR.BAL HOLD // vib-ok",
-    "at": "2026-12-12T08:18:00Z"
+    "id": "pulse-cool-loop",
+    "title": "Coolant loop lock",
+    "shorthand": "COOL.LOOP LOCK // flow-ok",
+    "at": "2026-12-13T08:19:00Z"
   }
 }
