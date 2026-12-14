@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-cool-loop",
-    "title": "Coolant loop lock",
-    "shorthand": "COOL.LOOP LOCK // flow-ok",
-    "at": "2026-12-13T08:19:00Z"
+    "id": "pulse-feed-mix",
+    "title": "Feed mixer lock",
+    "shorthand": "FEED.MIX LOCK // ratio-ok",
+    "at": "2026-12-14T08:22:00Z"
   }
 }

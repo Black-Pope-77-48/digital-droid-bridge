@@ -751,4 +751,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "iris-21",
     shorthand: "COOL.LOOP LOCK // flow-ok",
   },
+  {
+    id: "pulse-feed-mix",
+    title: "Feed mixer lock",
+    vertical: "agrifood",
+    agentId: "haul-03",
+    shorthand: "FEED.MIX LOCK // ratio-ok",
+  },
 ];
