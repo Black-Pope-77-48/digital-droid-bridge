@@ -758,4 +758,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "haul-03",
     shorthand: "FEED.MIX LOCK // ratio-ok",
   },
+  {
+    id: "pulse-hx-seal",
+    title: "Heat exchanger seal",
+    vertical: "energy",
+    agentId: "arc-02",
+    shorthand: "HX.SEAL LOCK // leak-ok",
+  },
 ];
