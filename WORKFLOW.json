@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-hx-seal",
-    "title": "Heat exchanger seal",
-    "shorthand": "HX.SEAL LOCK // leak-ok",
-    "at": "2026-12-15T08:19:00Z"
+    "id": "pulse-sonar-ping",
+    "title": "Sonar ping lock",
+    "shorthand": "SON.PING LOCK // echo-ok",
+    "at": "2026-12-16T08:20:40Z"
   }
 }
