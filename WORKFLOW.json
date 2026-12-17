@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-sonar-ping",
-    "title": "Sonar ping lock",
-    "shorthand": "SON.PING LOCK // echo-ok",
-    "at": "2026-12-16T08:20:40Z"
+    "id": "pulse-dolly-track",
+    "title": "Dolly track lock",
+    "shorthand": "DOLLY.TRK LOCK // path-ok",
+    "at": "2026-12-17T08:19:04Z"
   }
 }
