@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-pdu-load",
-    "title": "PDU load lock",
-    "shorthand": "PDU.LOAD LOCK // amp-ok",
-    "at": "2026-12-18T08:19:30Z"
+    "id": "pulse-ais-trans",
+    "title": "AIS transmitter lock",
+    "shorthand": "AIS.TRANS LOCK // pos-ok",
+    "at": "2026-12-19T08:31:00Z"
   }
 }
