@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-silo-vent",
-    "title": "Silo vent lock",
-    "shorthand": "SILO.VENT LOCK // press-ok",
-    "at": "2026-12-22T08:19:00Z"
+    "id": "pulse-coolant-valve",
+    "title": "Coolant valve lock",
+    "shorthand": "COOL.VALVE LOCK // flow-ok",
+    "at": "2026-12-23T09:20:00Z"
   }
 }
