@@ -814,4 +814,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "nest-18",
     shorthand: "SILO.VENT LOCK // press-ok",
   },
+  {
+    id: "pulse-coolant-valve",
+    title: "Coolant valve lock",
+    vertical: "compute",
+    agentId: "iris-21",
+    shorthand: "COOL.VALVE LOCK // flow-ok",
+  },
 ];
