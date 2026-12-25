@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-prop-pitch",
-    "title": "Propeller pitch lock",
-    "shorthand": "PROP.PITCH LOCK // angle-ok",
-    "at": "2026-12-24T08:21:00Z"
+    "id": "pulse-pal-arm",
+    "title": "Palletizer arm lock",
+    "shorthand": "PAL.ARM LOCK // pos-ok",
+    "at": "2026-12-25T08:22:00Z"
   }
 }
