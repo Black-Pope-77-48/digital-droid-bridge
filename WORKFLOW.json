@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-pal-arm",
-    "title": "Palletizer arm lock",
-    "shorthand": "PAL.ARM LOCK // pos-ok",
-    "at": "2026-12-25T08:22:00Z"
+    "id": "pulse-barcode-scan",
+    "title": "Barcode scanner lock",
+    "shorthand": "BAR.SCAN LOCK // code-ok",
+    "at": "2026-12-26T08:23:00Z"
   }
 }
