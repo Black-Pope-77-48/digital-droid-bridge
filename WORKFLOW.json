@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-barcode-scan",
-    "title": "Barcode scanner lock",
-    "shorthand": "BAR.SCAN LOCK // code-ok",
-    "at": "2026-12-26T08:23:00Z"
+    "id": "pulse-scale-plat",
+    "title": "Scale platform lock",
+    "shorthand": "SCALE.PLT LOCK // zero-ok",
+    "at": "2026-12-27T08:22:30Z"
   }
 }
