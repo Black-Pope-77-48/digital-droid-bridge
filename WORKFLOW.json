@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-scale-plat",
-    "title": "Scale platform lock",
-    "shorthand": "SCALE.PLT LOCK // zero-ok",
-    "at": "2026-12-27T08:22:30Z"
+    "id": "pulse-precip-volt",
+    "title": "Precipitator voltage lock",
+    "shorthand": "PREC.VOLT LOCK // field-ok",
+    "at": "2026-12-28T08:26:21Z"
   }
 }
