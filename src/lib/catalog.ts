@@ -849,4 +849,11 @@ export const PULSE_TEMPLATES: JobTemplate[] = [
     agentId: "haul-03",
     shorthand: "SCALE.PLT LOCK // zero-ok",
   },
+  {
+    id: "pulse-precip-volt",
+    title: "Precipitator voltage lock",
+    vertical: "climate",
+    agentId: "kite-07",
+    shorthand: "PREC.VOLT LOCK // field-ok",
+  },
 ];
