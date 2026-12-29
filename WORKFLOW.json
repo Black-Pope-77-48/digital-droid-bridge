@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-precip-volt",
-    "title": "Precipitator voltage lock",
-    "shorthand": "PREC.VOLT LOCK // field-ok",
-    "at": "2026-12-28T08:26:21Z"
+    "id": "pulse-ups-batt",
+    "title": "UPS battery lock",
+    "shorthand": "UPS.BATT LOCK // charge-ok",
+    "at": "2026-12-29T08:20:34Z"
   }
 }
