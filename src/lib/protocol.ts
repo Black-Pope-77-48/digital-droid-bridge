@@ -10,7 +10,7 @@ export const VERTICAL_HINTS: Record<Vertical, string[]> = {
   media: ["feed", "cast", "cut", "studio", "air", "cue", "slate", "boom", "mic", "dolly", "track"],
   legal: ["clause", "file", "hold", "claim", "docket", "notary"],
   climate: ["press", "atmo", "seal", "stack", "opacity", "cool", "spray", "bag", "dust", "flue", "scrub", "hvac", "damper", "tower", "desal", "membrane", "precip"],
-  compute: ["opt", "scan", "sync", "wafer", "etch", "probe", "card", "mask", "fan", "tray", "rack", "laser", "align", "vac", "chamber", "fiber", "splice", "ssd", "raid", "coolant", "loop", "pdu"],
+  compute: ["opt", "scan", "sync", "wafer", "etch", "probe", "card", "mask", "fan", "tray", "rack", "laser", "align", "vac", "chamber", "fiber", "splice", "ssd", "raid", "coolant", "loop", "pdu", "ups"],
   maritime: ["berth", "hull", "tide", "strake", "fair", "shaft", "align", "hatch", "winch", "brake", "anchor", "chain", "bilge", "pump", "ballast", "trim", "gyro", "rudder", "servo", "sonar", "ping", "ais", "prop", "pitch"],
   agrifood: ["yield", "silo", "lot", "valve", "irrig", "cold", "probe", "grain", "dryer", "seed", "drill", "combine", "header", "pivot", "arm", "feed", "mix", "vent"],
 };
