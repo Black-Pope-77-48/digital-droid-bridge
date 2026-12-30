@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-ups-batt",
-    "title": "UPS battery lock",
-    "shorthand": "UPS.BATT LOCK // charge-ok",
-    "at": "2026-12-29T08:20:34Z"
+    "id": "pulse-oxygen-conc",
+    "title": "Oxygen concentrator lock",
+    "shorthand": "O2.CONC LOCK // purity-ok",
+    "at": "2026-12-30T08:20:00Z"
   }
 }
