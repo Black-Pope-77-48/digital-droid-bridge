@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-oxygen-conc",
-    "title": "Oxygen concentrator lock",
-    "shorthand": "O2.CONC LOCK // purity-ok",
-    "at": "2026-12-30T08:20:00Z"
+    "id": "pulse-robot-weld",
+    "title": "Robot weld path lock",
+    "shorthand": "ROB.WELD LOCK // path-ok",
+    "at": "2026-12-31T08:20:00Z"
   }
 }
