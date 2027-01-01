@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-robot-weld",
-    "title": "Robot weld path lock",
-    "shorthand": "ROB.WELD LOCK // path-ok",
-    "at": "2026-12-31T08:20:00Z"
+    "id": "pulse-hyd-press",
+    "title": "Hydraulic press lock",
+    "shorthand": "HYD.PRESS LOCK // psi-ok",
+    "at": "2027-01-01T08:20:00Z"
   }
 }
