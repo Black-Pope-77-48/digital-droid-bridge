@@ -22,9 +22,9 @@
     ]
   },
   "lastPulse": {
-    "id": "pulse-hyd-press",
-    "title": "Hydraulic press lock",
-    "shorthand": "HYD.PRESS LOCK // psi-ok",
-    "at": "2027-01-01T08:20:00Z"
+    "id": "pulse-tele-lock",
+    "title": "Teleprompter lock",
+    "shorthand": "TELE.PROM LOCK // scroll-ok",
+    "at": "2027-01-02T08:20:10Z"
   }
 }
